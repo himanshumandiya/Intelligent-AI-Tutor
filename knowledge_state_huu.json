@@ -1,0 +1,45 @@
+{
+  "mastery_probs": {
+    "machine learning": 0.8736842105263158,
+    "supervised learning": 0.2673684210526316,
+    "unsupervised learning": 0.2673684210526316,
+    "regression": 0.2,
+    "classification": 0.2,
+    "neural networks": 0.2673684210526316,
+    "backpropagation": 0.2,
+    "gradient descent": 0.2,
+    "deep learning": 0.2,
+    "cnn": 0.2,
+    "rnn": 0.2,
+    "overfitting": 0.2,
+    "regularization": 0.2,
+    "clustering": 0.2,
+    "pca": 0.2,
+    "q learning": 0.2,
+    "supervised": 0.2673684210526316,
+    "unsupervised": 0.2673684210526316,
+    "reinforcement learning": 0.2673684210526316
+  },
+  "interaction_history": [
+    {
+      "concept": "machine learning",
+      "correct": true,
+      "mastery": 0.5764705882352941,
+      "timestamp": "2026-06-13T10:48:59.493422"
+    },
+    {
+      "concept": "machine learning",
+      "correct": true,
+      "mastery": 0.8736842105263158,
+      "timestamp": "2026-06-13T10:50:23.541339"
+    }
+  ],
+  "concept_performance": {
+    "machine learning": [
+      1,
+      1
+    ]
+  },
+  "learning_rate": 0.3,
+  "last_updated": "2026-06-13T10:50:23.541760"
+}
